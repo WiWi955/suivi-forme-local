@@ -1,6 +1,6 @@
 # AGENTS.md — Suivi Forme (version locale)
 
-Ce fichier est lu automatiquement par les agents qui ouvrent ce dépôt (Claude Code le charge via `CLAUDE.md`).
+Ce fichier est lu automatiquement par les agents qui ouvrent ce dépôt.
 Il a deux parties : **(A)** les règles pour travailler sur le code, **(B)** le guide pour passer à la version
 serveur. Lis d'abord ce que l'utilisateur demande : n'applique la partie B **que s'il veut passer à la version
 serveur** (héberger l'appli, avoir le connecteur MCP, automatiser les pas).
