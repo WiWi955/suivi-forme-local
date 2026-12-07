@@ -1,0 +1,4 @@
+*.json.bak
+suivi-forme-*.json
+.DS_Store
+Thumbs.db
